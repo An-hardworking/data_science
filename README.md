@@ -9,7 +9,7 @@ This project uses medical examination data to classify whether a patient has car
 
 ## Dataset
 
-- **Source:** [Kaggle — Cardiovascular Disease dataset](link-to-your-kaggle-source)
+- **Source:** [Kaggle — Cardiovascular Disease dataset](https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset)
 - **Size:** ~70,000 patient records
 - **Target:** `cardio` (binary — presence/absence of cardiovascular disease)
 - **Features (11 total):**
